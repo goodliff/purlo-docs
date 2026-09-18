@@ -1,0 +1,51 @@
+site_name: Purlo
+site_description: A simple, developer-friendly image-processing API — resize, convert, compress, and strip metadata in one call.
+site_url: https://docs.purlo.dev/
+repo_url: https://github.com/goodliff/purlo-docs
+edit_uri: ""
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+
+# Explicit nav — only these pages ship. Internal ops docs live in the main repo's
+# internal-docs/ and are never synced here.
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Endpoint reference: reference.md
+  - Authentication: authentication.md
+  - Errors & limits: errors-and-limits.md
+  - Privacy: privacy.md
+  - Examples: examples.md
+  - RapidAPI examples: rapidapi-examples.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+plugins:
+  - search

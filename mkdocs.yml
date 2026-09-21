@@ -6,6 +6,11 @@ edit_uri: ""
 
 theme:
   name: material
+  logo: assets/purlo-logo.svg
+  favicon: assets/favicon.svg
+  font:
+    text: Hanken Grotesk
+    code: JetBrains Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -26,6 +31,9 @@ theme:
     - navigation.top
     - content.code.copy
     - search.suggest
+
+extra_css:
+  - stylesheets/extra.css
 
 # Explicit nav — only these pages ship. Internal ops docs live in the main repo's
 # internal-docs/ and are never synced here.

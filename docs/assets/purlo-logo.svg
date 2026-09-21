@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 96 36" role="img" aria-label="Purlo">
+  <circle cx="12" cy="48" r="7.5" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <line x1="27" y1="48" x2="33" y2="48" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="48" cy="48" r="7.5" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <line x1="63" y1="48" x2="67.5" y2="48" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="72" y="35" width="22" height="26" rx="8" fill="#ffffff"/>
+</svg>

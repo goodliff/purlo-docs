@@ -107,7 +107,7 @@ you're self-hosting with overrides):
 | Max decoded pixels | ~40 MP (e.g. 8000×5000) | Both — decompression-bomb guard |
 | Max resize dimension | 10,000 px | `resize.w` / `resize.h` |
 | Processing deadline | 15 s | Per request |
-| Fetch timeout | 10 s | Per `url` fetch, per hop |
+| Fetch timeout | 10 s | Per `url` fetch, in total: every redirect hop plus the download |
 | Max redirects | 3 | `url` fetch |
 | Max concurrent processing jobs | 2 | Server-wide — beyond this, new requests get `503 busy` |
 | Max concurrent URL fetches | 4 | Server-wide — beyond this, new fetch requests get `503 fetch_busy` |

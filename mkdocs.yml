@@ -33,6 +33,12 @@ theme:
     - content.code.copy
     - search.suggest
 
+extra:
+  social:
+    - icon: material/web
+      link: https://purlo.dev/
+      name: purlo.dev
+
 extra_css:
   - stylesheets/extra.css
 
@@ -47,6 +53,9 @@ nav:
   - Privacy: privacy.md
   - Examples: examples.md
   - RapidAPI examples: rapidapi-examples.md
+  # Back to the marketing site, where signup and checkout live.
+  - Get a free API key: https://purlo.dev/#get
+  - Pricing: https://purlo.dev/#pricing
 
 markdown_extensions:
   - admonition

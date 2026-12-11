@@ -31,8 +31,7 @@ link — no card, about a minute.
    the same whether or not you already have an account). This endpoint is
    rate-limited per IP — too many attempts return `429 rate_limited`.
 
-2. **Click the link** in the email. It's single-use and expires (30 minutes by
-   default).
+2. **Click the link** in the email. It's single-use and expires after 24 hours.
 
 3. **Get your key.** The link opens `GET /v1/signup/verify?token=...`, which
    returns:
